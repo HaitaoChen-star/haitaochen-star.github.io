@@ -84,8 +84,6 @@
 <nav aria-label="Primary navigation">
 <a href="index.html#about">About</a>
 <a aria-current="page" href="portfolio.html">Research</a>
-<a href="index.html#publications">Publications</a>
-<a href="index.html#teaching">Teaching</a>
 <a href="assets/Haitao_Book_Chen_CV.pdf">CV</a>
 </nav>
 </div>
@@ -104,11 +102,15 @@
       <p>Developed a workflow for extracting vehicle interactions from the Waymo Open Dataset and Lyft Level 5 dataset, engineering trajectory-derived features, and comparing predictive models for yielding decisions at unsignalized intersections.</p>
       <p class="tech-methods">Python · Feature engineering · XGBoost · Logistic regression</p>
     </article>
-    <article class="tech-card" id="simulator-development">
+    <article class="tech-card published-card" id="simulator-development">
+      <span id="v2v" aria-hidden="true"></span><span id="selected-research" aria-hidden="true"></span>
       <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener noreferrer">Interactive Driving Simulation</a></h3>
+      <p class="project-status"><em>Accident Analysis &amp; Prevention</em>, 2026</p>
+      <p class="research-authors"><strong>Haitao (Book) Chen</strong>, Yiqi Zhang</p>
       <p>Designed interactive mixed-traffic scenarios in STISIM and used Visual Basic Open Module scripts to trigger automated-vehicle driving behaviors within controlled experiments. Developed experimental scenarios to study the effects of driving style and vehicle-to-vehicle communication.</p>
-      <p class="tech-methods">STISIM · Visual Basic · Event-driven simulation · Behavioral data</p>
-      <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener noreferrer">Paper</a>
+      <p><strong>Key finding: </strong>V2V cues improved decision alignment and reduced confusion and braking; and more assertive, yet rule-compliant AV behavior helped drivers interpret AV intent.</p>
+      <div class="project-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener noreferrer">Paper</a><details><summary>Abstract &amp; figure</summary><figure><img alt="Two pathways for reducing driver confusion through V2V communication and AV driving style" loading="lazy" src="assets/v2v-concept.webp"/></figure><p>Drivers in human-driven vehicles (HDVs) can get confused when encountering automated vehicles (AVs) driving so defensively that their behavior differs from what human drivers actually expect. The confusion may potentially provoke aggression toward AVs and jeopardize traffic safety. This study investigated whether a vehicle-to-vehicle (V2V) communication system can help mitigate HDV drivers’ confusion and aggressive driving behavior toward AVs in HDV-AV interaction, considering the driving styles of both HDV drivers and AVs. Forty-eight participants, classified by driving style (defensive, moderate, or aggressive), completed a driving simulator experiment in two blocks (V2V-off vs. V2V-on). In each block, they interacted with aggressive AVs and defensive AVs, respectively. Behavioral indicators of confusion and aggressive driving behavior were recorded from the driving simulator, and subjective confusion was measured via questionnaires. The results showed that compared to the V2V-off condition, interaction under the V2V-on condition significantly reduced HDV drivers’ confusion and mitigated aggressive driving behavior during the interaction. Aggressive AVs that asserted their right-of-way elicited less confusion among HDV drivers than defensive AVs that were more inclined to yield to other vehicles. These findings suggest that V2V communication and aggressive yet rule-compliant AV driving styles help reduce driver confusion and aggressive driving behavior, thereby improving HDV drivers’ experiences and reducing conflict risk during HDV-AV negotiations.</p></details></div>
+      <p class="tech-methods">STISIM · Visual Basic · Event-driven simulation · Behavioral data · V2V interface · Mixed-effects models</p>
     </article>
     <article class="tech-card" id="adversarial-perception">
       <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:IjCSPb-OGe4C" target="_blank" rel="noopener noreferrer">Human–AI Collaboration under Adversarial Attack</a></h3>
@@ -123,15 +125,6 @@
       <p>Analyzed driver-initiated takeovers in response to aggressive surrounding vehicles, including willingness to intervene, post-takeover driving behavior, and physiological responses. Applied statistical models to repeated-measures behavioral data.</p>
       <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:UeHWp8X0CEIC" target="_blank" rel="noopener noreferrer">Paper</a>
       <p class="tech-methods">Mixed-effects modeling · Behavioral analysis · Time-series driving data · Heart-rate variability</p>
-    </article>
-    <article class="tech-card published-card" id="v2v">
-      <span id="selected-research" aria-hidden="true"></span>
-      <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener noreferrer">Mitigating driver confusion and aggression in mixed traffic: Effects of V2V communication and driving style</a></h3>
-      <p class="project-status"><em>Accident Analysis &amp; Prevention</em>, 2026</p>
-      <p class="research-authors"><strong>Haitao (Book) Chen</strong>, Yiqi Zhang</p>
-      <p><strong>Key finding: </strong>V2V cues improved decision alignment and reduced confusion and braking; and more assertive, yet rule-compliant AV behavior helped drivers interpret AV intent.</p>
-      <div class="project-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener noreferrer">Paper</a><details><summary>Abstract &amp; figure</summary><figure><img alt="Two pathways for reducing driver confusion through V2V communication and AV driving style" loading="lazy" src="assets/v2v-concept.webp"/></figure><p>Drivers in human-driven vehicles (HDVs) can get confused when encountering automated vehicles (AVs) driving so defensively that their behavior differs from what human drivers actually expect. The confusion may potentially provoke aggression toward AVs and jeopardize traffic safety. This study investigated whether a vehicle-to-vehicle (V2V) communication system can help mitigate HDV drivers’ confusion and aggressive driving behavior toward AVs in HDV-AV interaction, considering the driving styles of both HDV drivers and AVs. Forty-eight participants, classified by driving style (defensive, moderate, or aggressive), completed a driving simulator experiment in two blocks (V2V-off vs. V2V-on). In each block, they interacted with aggressive AVs and defensive AVs, respectively. Behavioral indicators of confusion and aggressive driving behavior were recorded from the driving simulator, and subjective confusion was measured via questionnaires. The results showed that compared to the V2V-off condition, interaction under the V2V-on condition significantly reduced HDV drivers’ confusion and mitigated aggressive driving behavior during the interaction. Aggressive AVs that asserted their right-of-way elicited less confusion among HDV drivers than defensive AVs that were more inclined to yield to other vehicles. These findings suggest that V2V communication and aggressive yet rule-compliant AV driving styles help reduce driver confusion and aggressive driving behavior, thereby improving HDV drivers’ experiences and reducing conflict risk during HDV-AV negotiations.</p></details></div>
-      <p class="tech-methods">STISIM · V2V interface · Experimental design · Mixed-effects models</p>
     </article>
     <article class="tech-card published-card" id="driving-style">
       <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=w6jIqIYAAAAJ&amp;citation_for_view=w6jIqIYAAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener noreferrer">Mitigating aggression toward AVs in mixed traffic: Effects of automated driving styles and human driving styles</a></h3>
