@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Selected human factors and automated driving research projects by Haitao (Book) Chen." name="description"/>
-<title>Research Interest | Haitao (Book) Chen</title>
+<meta content="Research and technical projects in human-centered AI, machine learning, behavioral modeling, and automated systems by Haitao (Book) Chen." name="description"/>
+<title>Research &amp; Technical Projects | Haitao (Book) Chen</title>
 <link href="styles.css" rel="stylesheet"/>
 <style>
 /* Portfolio-specific layout, extending the homepage's styles.css. */
@@ -41,6 +41,25 @@
 .research-copy .abstract-details summary::-webkit-details-marker{display:none;}
 .research-copy .abstract-details[open] .abstract-text{flex-basis:100%;width:100%;font-size:.93rem;line-height:1.6;color:inherit;margin:.65rem 0 .1rem;}
 .research-copy .abstract-details:not([open]) .abstract-text{display:none;}
+
+/* Technical portfolio */
+.portfolio-page{padding-bottom:2rem}
+.portfolio-page .portfolio-intro{padding:2.6rem 0 1.5rem}
+.portfolio-page .portfolio-intro h1{font-size:2.15rem;line-height:1.15}
+.portfolio-jump{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1rem;font-size:.95rem}
+.portfolio-jump a,.tech-card a{color:#204b70;font-weight:600}
+.portfolio-page .tech-section,.portfolio-page .research-list{padding:2rem 0;scroll-margin-top:85px}
+.portfolio-page .tech-section>h2,.portfolio-page .research-list>h2{font-size:1.65rem;margin:0 0 1rem}
+.tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.tech-card{border:1px solid #d9dee2;border-top:3px solid #204b70;border-radius:7px;padding:1.25rem;background:#fff;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.tech-card h3{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;line-height:1.3;margin:0 0 .6rem}
+.tech-card p{font-size:.94rem;line-height:1.55;margin:.25rem 0 .8rem}
+.tech-card .tech-methods{margin-top:auto;padding-top:.7rem;color:#57616b;font-size:.82rem;border-top:1px solid #e3e7ea;width:100%}
+.tech-card .project-status{color:#57616b;font-size:.83rem;margin:0 0 .55rem}
+.tech-card a{font-size:.88rem;margin-top:.3rem}
+.research-copy h3{font-family:Georgia,'Times New Roman',serif;font-size:1.32rem;line-height:1.3;margin:0 0 .28rem}
+@media(max-width:680px){.tech-grid{grid-template-columns:1fr}.portfolio-page .portfolio-intro{padding:1.8rem 0 1.2rem}.portfolio-page .portfolio-intro h1{font-size:1.8rem}.tech-card{padding:1rem}}
+
 </style>
 </head>
 <body>
@@ -55,11 +74,49 @@
 <a href="assets/Haitao_Book_Chen_CV.pdf">CV</a>
 </nav>
 </div>
-</article>
+
+</header>
+<main class="container portfolio-page">
+<section class="portfolio-intro" aria-labelledby="portfolio-title">
+  <h1 id="portfolio-title">Research &amp; Technical Projects</h1>
+  <p>Computational modeling, machine learning, and human-centered experiments for intelligent and autonomous systems.</p>
+  <div class="portfolio-jump"><a href="#technical-projects">Technical Projects</a><a href="#selected-research">Selected Research</a></div>
+</section>
+<section id="technical-projects" class="tech-section" aria-labelledby="technical-title">
+  <h2 id="technical-title">Technical Projects</h2>
+  <div class="tech-grid">
+    <article class="tech-card" id="decision-prediction">
+      <h3>Machine Learning for Driving Decision Prediction</h3>
+      <p class="project-status">Ongoing research</p>
+      <p>Developed a workflow for extracting vehicle interactions from the Waymo Open Dataset and Lyft Level 5 dataset, engineering trajectory-derived features, and comparing predictive models for yielding decisions at unsignalized intersections.</p>
+      <p class="tech-methods">Python · Feature engineering · Random forests · Gradient boosting · Logistic regression</p>
+    </article>
+    <article class="tech-card" id="simulator-development">
+      <h3>Interactive Driving Simulation</h3>
+      <p>Designed interactive mixed-traffic scenarios in STISIM and used Visual Basic Open Module scripts to trigger automated-vehicle driving behaviors within controlled experiments. Developed experimental scenarios to study the effects of driving style and vehicle-to-vehicle communication.</p>
+      <p class="tech-methods">STISIM · Visual Basic · Event-driven simulation · Behavioral data</p>
+      <a href="#v2v">Related publication</a>
+    </article>
+    <article class="tech-card" id="adversarial-perception">
+      <h3>Human–AI Collaboration under Adversarial Perception Failures</h3>
+      <p class="project-status">Ongoing research · HFES ASPIRE 2026</p>
+      <p>Evaluated augmented-reality head-up display designs for supporting driver situation awareness during adversarial perception failures in Level 3 automated driving. Used controlled simulation and human performance measures to assess interface effectiveness.</p>
+      <p class="tech-methods">Human–AI collaboration · Adversarial ML evaluation · AR-HUD · Situation awareness</p>
+    </article>
+    <article class="tech-card" id="takeover-analysis">
+      <h3>Driver-Initiated Takeover and Behavioral Analysis</h3>
+      <p class="project-status">Ongoing research · HFES ASPIRE 2026</p>
+      <p>Analyzed driver-initiated takeovers in response to aggressive surrounding vehicles, including willingness to intervene, post-takeover driving behavior, and physiological responses. Applied statistical models to repeated-measures behavioral data.</p>
+      <p class="tech-methods">Mixed-effects modeling · Behavioral analysis · Time-series driving data · Heart-rate variability</p>
+    </article>
+  </div>
+</section>
+<section id="selected-research" class="research-list" aria-labelledby="research-title">
+  <h2 id="research-title">Selected Research</h2>
 <article class="research-entry" id="v2v">
 <div class="research-image"><img alt="Two pathways for reducing driver confusion through V2V communication and AV driving style" loading="lazy" src="assets/v2v-concept.webp"/></div>
 <div class="research-copy">
-<h2>Mitigating driver confusion and aggression in mixed traffic: Effects of V2V communication and driving style</h2>
+<h3>Mitigating driver confusion and aggression in mixed traffic: Effects of V2V communication and driving style</h3>
 <p class="authors"><strong>Haitao (Book) Chen</strong>, Yiqi Zhang</p>
 <p class="venue"><em>Accident Analysis &amp; Prevention</em>, 2026</p><div class="research-links"><a href="https://doi.org/10.1016/j.aap.2026.108676" rel="noopener noreferrer" target="_blank">Paper</a><span class="slash">/</span><details class="abstract-details"><summary>Abstract</summary><p class="abstract-text">Drivers in human-driven vehicles (HDVs) can get confused when encountering automated vehicles (AVs) driving so defensively that their behavior differs from what human drivers actually expect. The confusion may potentially provoke aggression toward AVs and jeopardize traffic safety. This study investigated whether a vehicle-to-vehicle (V2V) communication system can help mitigate HDV drivers’ confusion and aggressive driving behavior toward AVs in HDV-AV interaction, considering the driving styles of both HDV drivers and AVs. Forty-eight participants, classified by driving style (defensive, moderate, or aggressive), completed a driving simulator experiment in two blocks (V2V-off vs. V2V-on). In each block, they interacted with aggressive AVs and defensive AVs, respectively. Behavioral indicators of confusion and aggressive driving behavior were recorded from the driving simulator, and subjective confusion was measured via questionnaires. The results showed that compared to the V2V-off condition, interaction under the V2V-on condition significantly reduced HDV drivers’ confusion and mitigated aggressive driving behavior during the interaction. Aggressive AVs that asserted their right-of-way elicited less confusion among HDV drivers than defensive AVs that were more inclined to yield to other vehicles. These findings suggest that V2V communication and aggressive yet rule-compliant AV driving styles help reduce driver confusion and aggressive driving behavior, thereby improving HDV drivers’ experiences and reducing conflict risk during HDV-AV negotiations.</p></details></div><p class="finding"><strong>Key finding: </strong>V2V cues improved decision alignment and reduced confusion and braking; and more assertive, yet rule-compliant AV behavior helped drivers interpret AV intent.</p><p class="methods">STISIM · V2V interface · Experimental design · Mixed-effects models</p>
 </div>
@@ -67,7 +124,7 @@
 <article class="research-entry" id="driving-style">
 <div class="research-image"><img alt="Decision-making chart comparing responses to defensive and assertive AV driving styles" loading="lazy" src="assets/driving-style.webp"/></div>
 <div class="research-copy">
-<h2>Mitigating aggression toward AVs in mixed traffic: Effects of automated driving styles and human driving styles</h2>
+<h3>Mitigating aggression toward AVs in mixed traffic: Effects of automated driving styles and human driving styles</h3>
 <p class="authors"><strong>Haitao (Book) Chen</strong>, Yiqi Zhang</p>
 <p class="venue"><em>Transportation Research Part F: Traffic Psychology and Behaviour</em>, 2026</p><div class="research-links"><a href="https://doi.org/10.1016/j.trf.2025.103431" rel="noopener noreferrer" target="_blank">Paper</a><span class="slash">/</span><details class="abstract-details"><summary>Abstract</summary><p class="abstract-text">As automated vehicles (AVs) technology advances, the deployment of AVs creates a mixed traffic environment in which human-driven vehicles (HVs) and AVs interact and coexist on the roads. This study investigated the effects of AVs’ automated driving styles on HV drivers’ decision-making, driving performance, and subjective evaluation while considering the manual driving styles of HV drivers. Thirty-six drivers participated in a driving simulator experiment, interacting with aggressive and defensive AVs in two separate blocks and experiencing four driving scenarios in each block. The results indicated that drivers with more aggressive driving styles tend to make less aggressive decisions when interacting with aggressive AVs compared to defensive AVs. In contrast, the decision-making of drivers with more defensive driving styles was not significantly influenced by AVs’ driving styles with which they interacted in mixed traffic. Regarding driving performance, all drivers demonstrated less aggressive behaviors when interacting with aggressive AVs than with defensive AVs, as reflected in longer time-to-collision (TTC). Additionally, human drivers reported lower trust and perceived higher risk when interacting with defensive AVs compared to aggressive AVs, with this effect varying based on their driving styles. These insights are crucial in informing the development of AV algorithms and establishing robust traffic regulations to enhance safe interactions between human drivers and AVs in mixed-traffic environments.</p></details></div><p class="finding"><strong>Key finding: </strong> More aggressive AV behavior helped mitigate aggressive human-driver decisions and led to larger safety margins.</p><p class="methods">STISIM · Driving simulation · Driver behavior · Logistic mixed models</p>
 </div>
@@ -75,7 +132,7 @@
 <article class="research-entry" id="penetration">
 <div class="research-image"><img alt="Graph of human driver decisions at different AV penetration rates" loading="lazy" src="assets/penetration-results.webp"/></div>
 <div class="research-copy">
-<h2>Behavioral adaptation in mixed traffic: the roles of AV penetration rate and human driving style</h2>
+<h3>Behavioral adaptation in mixed traffic: the roles of AV penetration rate and human driving style</h3>
 <p class="authors"><strong>Haitao (Book) Chen</strong>, Zheng Ma, Yiqi Zhang</p>
 <p class="venue"><em>Accident Analysis &amp; Prevention</em>, 2026</p><div class="research-links"><a href="https://doi.org/10.1016/j.aap.2026.108516" rel="noopener noreferrer" target="_blank">Paper</a><span class="slash">/</span><details class="abstract-details"><summary>Abstract</summary><p class="abstract-text">Automated vehicles (AVs) are designed to improve traffic safety, mobility, and driver comfort; however, their benefits depend on the widespread adoption of AVs. As full market penetration remains unlikely in the near term, AVs will continue to operate alongside human-driven vehicles (HDVs), making it essential to understand their interactions and the implications for traffic safety. This study investigated how different AV penetration rates (0%, 25%, 50%, 75%) influence HDV drivers’ behavioral adaptation at the tactical level and subjective evaluations, while considering drivers’ individual driving styles (aggressive, moderate, and defensive). Thirty-six drivers participated in a driving simulator experiment involving two driving scenarios (left-turn and lane-change scenarios) under varying AV penetration rates. Drivers’ adaptive decision-making in response to AVs’ defensive driving, as the AV penetration rate changed, was measured by the frequency of left turns executed without yielding and the distance maintained from surrounding vehicles during lane changes. Subjective evaluations were assessed through perceived safety and anxiety ratings collected after each trial. Results indicated that the influence of AV penetration rate was moderated by driving style. In the lane-change scenario, increased AV penetration rate resulted in more adaptive decision-making among aggressive and moderate drivers, whereas in the left-turn scenario, this effect emerged only for aggressive drivers. In contrast, AV penetration had no significant effect on defensive drivers’ behavior in either scenario. These findings suggest that higher AV penetration may compromise safety in mixed traffic by provoking more aggressive decision-making and aggressive behavior among certain driver types, highlighting the need to account for driver adaptation patterns in AV deployment strategies.</p></details></div><p class="finding"><strong>Key finding: </strong>Aggressive drivers adapted more aggressive negotiation decisions as AV penetration increased; defensive drivers exhibited relatively stable behavior across penetration rates.</p><p class="methods">STISIM · AV penetration · Behavioral adaptation · Mixed-effects models</p>
 </div>
